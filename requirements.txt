@@ -1,0 +1,15 @@
+streamlit>=1.36
+python-dotenv>=1.0
+requests>=2.32
+pypdf>=4.0
+
+# Embeddings + vector store (Phase 3)
+chromadb>=0.5
+sentence-transformers>=3.0
+
+# Testing
+pytest>=8.0
+reportlab>=4.0  # dev/test only: builds sample PDFs for tests
+
+# Screenshot tooling (dev only; uses the system Microsoft Edge, no browser download)
+playwright>=1.40
