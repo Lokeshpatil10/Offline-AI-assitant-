@@ -1,11 +1,11 @@
-# AGENTS.md — Private AI Knowledge Assistant (RAG Project)
+# AGENTS.md — Document Search Engine (RAG Project)
 
 This file records the important project rules. Any coding agent (including future sessions) must follow them.
 
 ## 1. Project
 
 AI-powered document search engine using Retri`eval-Augmented Generation (RAG).
-Product name: **Private AI Knowledge Assistant**
+Product name: **Document Search Engine**
 Stack: Python 3.x, Streamlit, ChromaDB, Sentence Transformers (`all-MiniLM-L6-v2`), Ollama (configurable local LLM), SQLite (app data), pytest.
 
 ## 2. Development approach (CRITICAL)

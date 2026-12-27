@@ -13,7 +13,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-APP_NAME = "Private AI Knowledge Assistant"
+APP_NAME = "Document Search Engine"
 APP_VERSION = "0.1.0"
 
 # Project root = parent of the app/ directory (this file is app/core/config.py).

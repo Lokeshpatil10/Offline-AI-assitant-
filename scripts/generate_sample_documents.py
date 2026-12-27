@@ -83,7 +83,7 @@ def cover(story, ss, title, subtitle, meta_lines):
     story.append(Paragraph(subtitle, ss["DocSub"]))
     for m in meta_lines:
         para(story, ss, m)
-    note(story, ss, "<b>Notice:</b> This is a fictional sample document created for demonstrating the Private AI Knowledge Assistant (RAG) project. Names, policies, numbers, and contacts are invented for testing and do not represent any real organization.")
+    note(story, ss, "<b>Notice:</b> This is a fictional sample document created for demonstrating the Document Search Engine (RAG) project. Names, policies, numbers, and contacts are invented for testing and do not represent any real organization.")
     story.append(Spacer(1, 0.05 * inch))
 
 
@@ -1177,7 +1177,7 @@ def generate_questions_pdf():
     path = OUT_DIR / "00_demo_questions.pdf"
     story = []
     cover(story, ss,
-          "Private AI Knowledge Assistant - Demo Questions",
+          "Document Search Engine - Demo Questions",
           "Sample questions for 5 domain documents (use after uploading the corresponding PDFs)",
           [
               "<b>Document ID:</b> DEMO-Q-2026-01 | <b>Version:</b> 1.0",

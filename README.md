@@ -1,4 +1,4 @@
-# Private AI Knowledge Assistant
+# Document Search Engine
 
 A privacy-first document question-answering system built with
 Retrieval-Augmented Generation (RAG). Upload your own documents and ask

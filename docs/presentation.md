@@ -1,12 +1,12 @@
 # Presentation outline
 
-A concise, slide-by-slide outline for presenting the Private AI Knowledge
-Assistant, with talking points and a live-demo script. Suggested length:
+A concise, slide-by-slide outline for presenting the Document Search
+Engine, with talking points and a live-demo script. Suggested length:
 12–15 minutes plus questions.
 
 ## Slide 1 — Title
 
-- **Private AI Knowledge Assistant**
+- **Document Search Engine**
 - A local, privacy-first RAG document Q&A system
 - Your name / course / date
 

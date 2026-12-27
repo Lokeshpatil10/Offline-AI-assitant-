@@ -90,9 +90,9 @@ def _check_data_dirs() -> None:
 
 def main() -> None:
     if _USE_ASCII:
-        print(_colored("Private AI Knowledge Assistant - environment check", CYAN))
+        print(_colored("Document Search Engine - environment check", CYAN))
     else:
-        print(_colored("Private AI Knowledge Assistant — environment check", CYAN))
+        print(_colored("Document Search Engine — environment check", CYAN))
     _check_python()
     _check_git()
     settings = load_settings()

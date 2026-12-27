@@ -1,4 +1,4 @@
-# Project report — Private AI Knowledge Assistant
+# Project report — Document Search Engine
 
 ## 1. Objective
 

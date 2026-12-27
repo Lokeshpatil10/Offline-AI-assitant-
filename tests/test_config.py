@@ -9,7 +9,7 @@ class TestSettingsDefaults:
     """Ensure load_settings() returns sensible defaults."""
 
     def test_app_name_is_defined(self) -> None:
-        assert APP_NAME == "Private AI Knowledge Assistant"
+        assert APP_NAME == "Document Search Engine"
 
     def test_settings_are_dataclass(self) -> None:
         from dataclasses import fields
@@ -34,8 +34,13 @@ class TestSettingsPaths:
         assert s.db_path.is_absolute()
         assert s.auth_db_path.is_absolute()
 
-    def test_defaults_under_project_data(self) -> None:
-        s = load_settings()
+    def test_defaults_under_project_data(self, tmp_path, monkeypatch) -> None:
+        # Use a nonexistent env file so a developer's local `.env` cannot
+        # change the defaults under test. Clear account vars that an earlier
+        # load_settings() may have copied into os.environ.
+        monkeypatch.delenv("ADMIN_USERNAME", raising=False)
+        monkeypatch.delenv("ADMIN_PASSWORD", raising=False)
+        s = load_settings(env_file=str(tmp_path / "missing.env"))
         assert s.data_dir == PROJECT_ROOT / "data"
         assert s.chroma_dir == PROJECT_ROOT / "data" / "chroma"
         assert s.db_path == PROJECT_ROOT / "data" / "app.db"

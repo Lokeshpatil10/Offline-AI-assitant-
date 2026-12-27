@@ -51,7 +51,7 @@ def check_navigation_pages() -> None:
     titles = " ".join(t.value for t in at.title) + " ".join(
         s.value for s in at.subheader
     )
-    assert "Private AI Knowledge Assistant" in titles
+    assert "Document Search Engine" in titles
     print("  all pages rendered.")
 
 

@@ -1,7 +1,7 @@
 # User guide
 
-This guide describes the current, implemented behaviour of the Private AI
-Knowledge Assistant. For design details see `architecture.md`; for setup
+This guide describes the current, implemented behaviour of the Document
+Search Engine. For design details see `architecture.md`; for setup
 commands see the top-level `README.md`.
 
 ## 1. Install and run

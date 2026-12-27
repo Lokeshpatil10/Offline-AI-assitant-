@@ -159,6 +159,15 @@ class AuthRepository:
             created_at=record["created_at"],
         )
 
+    def set_password(self, user_id: str, password: str) -> None:
+        """Replace a user's password hash (used by offline admin recovery)."""
+        with self._connect() as conn:
+            conn.execute(
+                "UPDATE users SET password_hash = ? WHERE user_id = ?",
+                (hash_password(password), user_id),
+            )
+            conn.commit()
+
     def set_role(self, user_id: str, role: str) -> None:
         if role not in VALID_ROLES:
             raise AuthError(f"Invalid role '{role}'.")
